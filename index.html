@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1020">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<title>Orbitais atómicas · FQ A 10.º A</title>
+<style>
+  html,body{margin:0;height:100%;background:#0b1020;color:#e8ecf5;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;overflow:hidden}
+  #painel{position:absolute;top:12px;left:12px;max-width:330px;background:rgba(15,22,45,.88);border:1px solid #2b3a66;border-radius:10px;padding:12px 14px;font-size:14px;line-height:1.35}
+  #painel h1{font-size:17px;margin:0 0 6px}
+  #painel .grupo{margin:8px 0 4px;font-weight:600;color:#9fb4e8}
+  #botoes button{margin:3px 3px 0 0;padding:6px 9px;border-radius:6px;border:1px solid #3a4f8a;background:#16224a;color:#e8ecf5;cursor:pointer;font-size:14px}
+  #botoes button.ativo{background:#3b63d6;border-color:#6d8ff0}
+  #modos label{margin-right:10px;cursor:pointer}
+  #info{margin-top:8px;color:#c9d3ee}
+  #legenda{margin-top:6px;font-size:13px;color:#aab6d8}
+  #offline{margin-top:6px;font-size:12px;color:#6bdc8b}
+  .sw{display:inline-block;width:11px;height:11px;border-radius:2px;vertical-align:-1px;margin-right:4px}
+  #rodape{position:absolute;bottom:8px;left:12px;font-size:11px;color:#7f8bb0}
+</style>
+<script type="importmap">
+{"imports":{"three":"./lib/three.module.js","three/addons/":"./lib/addons/"}}
+</script>
+</head>
+<body>
+<div id="painel">
+  <h1>Orbitais atómicas</h1>
+  <div class="grupo">Escolhe a orbital</div>
+  <div id="botoes"></div>
+  <div class="grupo">Representação</div>
+  <div id="modos">
+    <label><input type="radio" name="modo" value="nuvem" checked> Nuvem</label>
+    <label><input type="radio" name="modo" value="superficie"> Superfície (90 %)</label>
+    <label><input type="radio" name="modo" value="ambas"> Ambas</label>
+  </div>
+  <label style="display:block;margin-top:6px"><input type="checkbox" id="eixos" checked> Mostrar eixos x, y, z</label>
+  <div id="info"></div>
+  <div id="legenda"><span class="sw" style="background:#4f8cff"></span>fase + &nbsp; <span class="sw" style="background:#ff9a3c"></span>fase −</div>
+  <div id="offline"></div>
+  <div style="margin-top:8px;font-size:12px;color:#9aa6c8">Computador: arrasta para rodar, roda do rato para aproximar.<br>Óculos: botão «ENTER VR». <b>Mãos</b>: pinça (polegar + indicador) perto da orbital para a agarrar e rodar; pinça com as duas mãos para mudar o tamanho; toca com o indicador nos botões à esquerda. <b>Comandos</b>: aponta a um botão e carrega no gatilho (no vazio = orbital seguinte); botão lateral = muda a representação.</div>
+</div>
+<div id="rodape">Funções de onda do átomo de hidrogénio (forma real das orbitais). A nuvem mostra onde é mais provável encontrar o eletrão.</div>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
