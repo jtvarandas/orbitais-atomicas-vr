@@ -2,7 +2,9 @@
 
 **Live Demo / Demonstração:** [orbitais10a.netlify.app](https://orbitais10a.netlify.app/)
 
-> **EN** — Interactive 3D and WebXR (VR + Hand Tracking) visualizer of hydrogen-like atomic orbitals (*s, p, d*) built for 10th-grade Physics & Chemistry (*Física e Química A*). Students can inspect the probability cloud, the 90% probability isosurface computed via Marching Cubes, wave-function phase signs (`+` / `−`), and 3D coordinate axes — on desktop, mobile, or VR headsets, completely offline as a Progressive Web App (PWA).
+![Orbitais Atómicas 3D e WebXR — Orbital 3dz²](preview.png)
+
+> **EN** — Interactive 3D and WebXR (VR + Hand Tracking) visualizer of hydrogen-like atomic orbitals (*s, p, d, f*) built for 10th-grade Physics & Chemistry (*Física e Química A*). Students can inspect the probability cloud, the 90% probability isosurface computed via Marching Cubes, wave-function phase signs (`+` / `−`), and 3D coordinate axes — on desktop, mobile, or VR headsets, completely offline as a Progressive Web App (PWA).
 >
 > **PT** — Visualizador interativo em 3D e Realidade Virtual (WebXR com deteção de mãos) de orbitais atómicas para Física e Química A (10.º ano). Permite explorar a nuvem eletrónica, a superfície de contorno (90% de probabilidade via *Marching Cubes*), a fase da função de onda (`+` / `−`) e os eixos *x, y, z* no computador, telemóvel ou óculos VR, com funcionamento offline (PWA).
 
